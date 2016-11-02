@@ -1,2 +1,2 @@
 Welcome!
-[one]
+[one](one)
