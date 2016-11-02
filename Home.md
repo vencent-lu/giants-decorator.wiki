@@ -1,4 +1,4 @@
-``java
+```java
 package com.sicent.net008client.web.decorator.function;
 
  
@@ -76,6 +76,6 @@ public class GetModuleConfigFunctionHandler implements FunctionHandler {
     }
 
 }
-``
+```
 
 sdfsfsdf
